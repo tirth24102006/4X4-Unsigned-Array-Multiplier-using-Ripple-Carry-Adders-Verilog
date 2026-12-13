@@ -28,7 +28,7 @@ A structural Verilog implementation of a **4-bit × 4-bit unsigned array multipl
 13. [Author](#-author)
 14. [License](#-license)
 
----
+--- 
 
 ## 📖 Overview 
 
